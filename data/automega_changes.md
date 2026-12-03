@@ -1,10 +1,8 @@
 # Automega feed změny
-- Čas (UTC): 2026-12-02T04:20:45.444787+00:00
+- Čas (UTC): 2026-12-03T04:53:06.192357+00:00
 
-## Nové produkty (3)
-- 74547
-- 74548
-- 74549
+## Nové produkty (0)
+- (žádné)
 
 ## Zmizelé produkty (0)
 - (žádné)
